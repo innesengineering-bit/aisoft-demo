@@ -1,0 +1,55 @@
+/*!*******************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./app/teqvim/teqvim.css ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************/
+/* Təqvim (/teqvim) — mobil birinci. Rəng yalnız istisnada: toqquşma = xəbərdarlıq rəngi. */
+.cal-nav { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin: 12px 0 4px; }
+.cal-nav .cal-title { font-weight: 700; margin-right: auto; }
+.cal-seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 999px; overflow: hidden; }
+.cal-seg a { padding: 6px 12px; font-size: 13px; color: var(--text-2); min-height: 32px; display: inline-flex; align-items: center; }
+.cal-seg a[aria-current="page"] { background: var(--surface-2); color: var(--text); font-weight: 700; }
+.cal-day { margin-top: 10px; }
+.cal-dh { font-size: 13px; font-weight: 700; color: var(--text-2); margin: 0 0 4px; display: flex; gap: 6px; align-items: baseline; }
+.cal-dh.today { color: var(--accent); }
+.cal-list { list-style: none; margin: 0; padding: 0; }
+.cal-it { display: grid; grid-template-columns: 70px 1fr; grid-gap: 10px; gap: 10px; padding: 10px 12px; border: 1px solid var(--line-soft); border-radius: 12px; background: var(--surface); margin-bottom: 6px; }
+.cal-it.clash { border-color: var(--warn, #B7791F); }
+.cal-tm { font-feature-settings: "tnum"; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 14px; }
+.cal-tm small { display: block; font-weight: 400; color: var(--text-2); font-size: 12px; }
+.cal-tt { font-weight: 600; overflow-wrap: anywhere; }
+.cal-meta { font-size: 13px; color: var(--text-2); overflow-wrap: anywhere; }
+.cal-empty { font-size: 13px; color: var(--text-2); padding: 4px 0 8px; }
+.cal-badge { font-size: 11px; font-weight: 700; border-radius: 999px; padding: 2px 8px; background: var(--surface-2); color: var(--text-2); margin-left: 4px; white-space: nowrap; }
+.cal-badge.warn { background: var(--warn-bg, #FDF3E1); color: var(--warn-ink, #6B3E12); }
+.mt-form fieldset { border: 1px solid var(--line-soft); border-radius: 12px; padding: 8px 12px 12px; margin: 10px 0; }
+.mt-form legend { font-size: 13px; font-weight: 600; padding: 0 4px; }
+.mt-chk { display: flex; gap: 8px; align-items: center; min-height: 36px; margin: 0; font-weight: 400; }
+.mt-audio { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 8px; }
+.nt-card { border: 1px solid var(--line-soft); border-radius: 12px; padding: 10px 12px; margin-bottom: 8px; background: var(--surface); }
+.nt-card .row { flex-wrap: wrap; justify-content: flex-start; gap: 6px; margin-top: 6px; }
+.mt-warn { border-color: var(--warn); background: var(--warn-bg); color: var(--warn-ink); padding: 10px 12px; }
+/* Ümumi input eni (100%) qutulara tətbiq olunmasın. */
+main.tq input[type="checkbox"] { width: 20px; height: 20px; min-height: 0; flex: 0 0 auto; margin: 0; padding: 0; }
+main.tq .mt-chk span.muted { margin-left: 2px; }
+
+/* Ay görünüşü: 7 sütun, tam həftələr. Kompüterdə xanada ilk 3 görüş; telefonda yalnız gün + say (xana → gün görünüşü). */
+.cal-month { width: 100%; table-layout: fixed; border-collapse: collapse; margin-top: 8px; background: var(--surface); }
+.cal-month th { font-size: 12px; font-weight: 600; color: var(--text-2); padding: 4px 0; text-align: center; }
+.cal-month td { border: 1px solid var(--line-soft); vertical-align: top; text-align: left; height: 92px; padding: 0; }
+.cal-month td.out { background: var(--surface-2); }
+.cal-month td.out .cal-mnum { color: var(--text-2); font-weight: 400; }
+.cal-month td.clash { box-shadow: inset 0 0 0 2px var(--warn, #B7791F); }
+.cal-mday { display: flex; justify-content: space-between; align-items: center; gap: 4px; padding: 4px 6px; min-height: 32px; color: inherit; text-decoration: none; }
+.cal-mnum { font-weight: 700; font-size: 13px; font-feature-settings: "tnum"; font-variant-numeric: tabular-nums; }
+.cal-month td.today .cal-mnum { background: var(--accent); color: var(--on-accent, #fff); border-radius: 999px; min-width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; }
+.cal-mcount { display: none; font-size: 11px; font-weight: 700; background: var(--surface-2); color: var(--text); border-radius: 999px; min-width: 18px; height: 18px; align-items: center; justify-content: center; padding: 0 4px; }
+.cal-mlist { list-style: none; margin: 0; padding: 0 4px 4px; }
+.cal-mlist li { font-size: 12px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cal-mlist li.clash a, .cal-mlist li.clash span { color: var(--warn-ink, #6B3E12); font-weight: 600; }
+.cal-mmore { color: var(--text-2); font-weight: 600; }
+@media (max-width: 600px) {
+  .cal-month td { height: 52px; }
+  .cal-mlist { display: none; }
+  .cal-mday { flex-direction: column; justify-content: flex-start; min-height: 50px; padding: 4px 2px; }
+  .cal-mcount { display: inline-flex; }
+}
+
